@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Finance Tracker</title>
+    <link rel="stylesheet" href="track.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="logo">Finance Tracker</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#dashboard">Dashboard</a></li>
+            <li><a href="#transactions">Transactions</a></li>
+            <li><a href="#goals">Goals</a></li>
+            <li><a href="#tips">Tips</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Homepage Section -->
+    <section id="home">
+        <h1>Personal Finance Tracker</h1>
+        <p>Track your money, plan your future.</p>
+        <a href="#dashboard" class="btn">Get Started</a>
+    </section>
+
+    <!-- Dashboard Section -->
+    <section id="dashboard">
+        <h2>Financial Dashboard</h2>
+        <div class="dashboard-grid">
+            <div class="card">
+                <h3>Total Income</h3>
+                <p class="amount income">$5,000</p>
+            </div>
+            <div class="card">
+                <h3>Total Expenses</h3>
+                <p class="amount expense">$3,200</p>
+            </div>
+            <div class="card">
+                <h3>Remaining Budget</h3>
+                <p class="amount">$1,800</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transactions Section -->
+    <section id="transactions">
+        <h2>Income & Expenses</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Description</th>
+                    <th>Category</th>
+                    <th>Amount</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="income">
+                    <td>2025-08-01</td>
+                    <td>Salary</td>
+                    <td>Income</td>
+                    <td>$3,000</td>
+                </tr>
+                <tr class="expense">
+                    <td>2025-08-02</td>
+                    <td>Groceries</td>
+                    <td>Food</td>
+                    <td>-$150</td>
+                </tr>
+                <tr class="expense">
+                    <td>2025-08-03</td>
+                    <td>Rent</td>
+                    <td>Housing</td>
+                    <td>-$1,200</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Budget Goals Section -->
+    <section id="goals">
+        <h2>Budget Goals</h2>
+        <div class="goals-grid">
+            <div class="goal-card">
+                <h3>Save $10,000</h3>
+                <p>Progress: 60%</p>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 60%;"></div>
+                </div>
+            </div>
+            <div class="goal-card">
+                <h3>Emergency Fund</h3>
+                <p>Progress: 20%</p>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 20%;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tips & Resources Section -->
+    <section id="tips">
+        <h2>Financial Tips</h2>
+        <ul>
+            <li><i class="fas fa-lightbulb"></i> Track daily expenses to identify spending patterns.</li>
+            <li><i class="fas fa-lightbulb"></i> Automate savings to build wealth effortlessly.</li>
+            <li><i class="fas fa-lightbulb"></i> Review your budget monthly to stay on track.</li>
+        </ul>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Stay Connected</h2>
+        <form>
+            <input type="email" placeholder="Enter your email" required>
+            <button type="submit" class="btn">Subscribe</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Personal Finance Tracker. Created by <a href="https://github.com">YourName</a>.</p>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+    </footer>
+</body>
+</html>
